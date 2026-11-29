@@ -29,10 +29,10 @@ Get the official, latest builds of FLUX below. Links always point directly to ve
 
 | Platform | Target Device | Version | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **Windows** | Windows 10 / 11 (x64) | `v1.0.15` | [⬇️ **Download FLUX Desktop Installer (.exe)**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.15/Flux-Setup-1.0.15.exe) |
+| **Windows** | Windows 10 / 11 (x64) | `v1.0.16` | [⬇️ **Download FLUX Desktop Installer (.exe)**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.16/Flux-Setup-1.0.16.exe) |
 | **Android Mobile** | Android Phones & Tablets (7.0+) | `v1.0.2` | [📱 **Download FLUX Mobile APK (.apk)**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.2/FluxMobile-release.apk) |
-| **Linux (AppImage)** | All Linux Distributions (x64) | `v1.0.15` | [📦 **Download FLUX AppImage**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.15/Flux-1.0.15.AppImage) |
-| **Linux (Debian)** | Ubuntu / Debian / Mint (`.deb`) | `v1.0.15` | [🐧 **Download FLUX Debian Package**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.15/flux_1.0.15_amd64.deb) |
+| **Linux (AppImage)** | All Linux Distributions (x64) | `v1.0.16` | [📦 **Download FLUX AppImage**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.16/Flux-1.0.16.AppImage) |
+| **Linux (Debian)** | Ubuntu / Debian / Mint (`.deb`) | `v1.0.16` | [🐧 **Download FLUX Debian Package**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.16/flux_1.0.16_amd64.deb) |
 
 > 💡 **Looking for past releases, checksums, or release notes?** Check the official [GitHub Releases](https://github.com/wadecalvin9/flux-releases/releases) page.
 
@@ -113,7 +113,7 @@ Designed for large screens with hardware-accelerated rendering, keyboard shortcu
 ## 🚀 Installation Instructions
 
 ### 🪟 Windows
-1. Download [Flux-Setup-1.0.15.exe](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.15/Flux-Setup-1.0.15.exe).
+1. Download [Flux-Setup-1.0.16.exe](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.16/Flux-Setup-1.0.16.exe).
 2. Double-click the installer and follow the prompt instructions to complete setup.
 3. Launch FLUX from your desktop shortcut or Start Menu.
 
@@ -125,12 +125,12 @@ Designed for large screens with hardware-accelerated rendering, keyboard shortcu
 ### 🐧 Linux
 - **AppImage**:
   ```bash
-  chmod +x Flux-1.0.15.AppImage
-  ./Flux-1.0.15.AppImage
+  chmod +x Flux-1.0.16.AppImage
+  ./Flux-1.0.16.AppImage
   ```
 - **Debian / Ubuntu**:
   ```bash
-  sudo dpkg -i flux_1.0.15_amd64.deb
+  sudo dpkg -i flux_1.0.16_amd64.deb
   ```
 
 ---
