@@ -10,8 +10,8 @@ Stream your favorite movies, TV shows, anime, and manga with cinema-grade playba
   <a href="https://github.com/wadecalvin9/flux-releases/releases/latest">
     <img src="https://img.shields.io/github/v/release/wadecalvin9/flux-releases?style=for-the-badge&color=E50914&label=Desktop%20Release" alt="Latest Desktop Release" />
   </a>
-  <a href="https://github.com/wadecalvin9/flux-releases/releases/download/mobile-v1.0.5/FluxMobile-release.apk">
-    <img src="https://img.shields.io/badge/Mobile%20APK-v1.0.5-E50914?style=for-the-badge&logo=android&logoColor=white" alt="Mobile APK Release" />
+  <a href="https://github.com/wadecalvin9/flux-releases/releases/download/mobile-v1.0.6/FluxMobile-release.apk">
+    <img src="https://img.shields.io/badge/Mobile%20APK-v1.0.6-E50914?style=for-the-badge&logo=android&logoColor=white" alt="Mobile APK Release" />
   </a>
   <a href="https://github.com/wadecalvin9/flux-releases/releases">
     <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android%20%7C%20Linux%20%7C%20TV-1c1c1c?style=for-the-badge" alt="Platforms Supported" />
@@ -29,10 +29,10 @@ Get the official, latest builds of FLUX below. Links always point directly to ve
 
 | Platform | Target Device | Version | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **Windows** | Windows 10 / 11 (x64) | `v1.0.22` | [⬇️ **Download FLUX Desktop Installer (.exe)**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.22/Flux-Setup-1.0.22.exe) |
-| **Android Mobile** | Android Phones & Tablets (7.0+) | `v1.0.5` | [📱 **Download FLUX Mobile APK (.apk)**](https://github.com/wadecalvin9/flux-releases/releases/download/mobile-v1.0.5/FluxMobile-release.apk) |
-| **Linux (AppImage)** | All Linux Distributions (x64) | `v1.0.22` | [📦 **Download FLUX AppImage**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.22/Flux-1.0.22.AppImage) |
-| **Linux (Debian)** | Ubuntu / Debian / Mint (`.deb`) | `v1.0.22` | [🐧 **Download FLUX Debian Package**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.22/flux_1.0.22_amd64.deb) |
+| **Windows** | Windows 10 / 11 (x64) | `v1.0.23` | [⬇️ **Download FLUX Desktop Installer (.exe)**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.23/Flux-Setup-1.0.23.exe) |
+| **Android Mobile** | Android Phones & Tablets (7.0+) | `v1.0.6` | [📱 **Download FLUX Mobile APK (.apk)**](https://github.com/wadecalvin9/flux-releases/releases/download/mobile-v1.0.6/FluxMobile-release.apk) |
+| **Linux (AppImage)** | All Linux Distributions (x64) | `v1.0.23` | [📦 **Download FLUX AppImage**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.23/Flux-1.0.23.AppImage) |
+| **Linux (Debian)** | Ubuntu / Debian / Mint (`.deb`) | `v1.0.23` | [🐧 **Download FLUX Debian Package**](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.23/flux_1.0.23_amd64.deb) |
 
 > 💡 **Looking for past releases, checksums, or release notes?** Check the official [GitHub Releases](https://github.com/wadecalvin9/flux-releases/releases) page.
 
@@ -113,24 +113,24 @@ Designed for large screens with hardware-accelerated rendering, keyboard shortcu
 ## 🚀 Installation Instructions
 
 ### 🪟 Windows
-1. Download [Flux-Setup-1.0.22.exe](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.22/Flux-Setup-1.0.22.exe).
+1. Download [Flux-Setup-1.0.23.exe](https://github.com/wadecalvin9/flux-releases/releases/download/v1.0.23/Flux-Setup-1.0.23.exe).
 2. Double-click the installer and follow the prompt instructions to complete setup.
 3. Launch FLUX from your desktop shortcut or Start Menu.
 
 ### 📱 Android Mobile
-1. Download [FluxMobile-release.apk](https://github.com/wadecalvin9/flux-releases/releases/download/mobile-v1.0.5/FluxMobile-release.apk) (`v1.0.5`).
+1. Download [FluxMobile-release.apk](https://github.com/wadecalvin9/flux-releases/releases/download/mobile-v1.0.6/FluxMobile-release.apk) (`v1.0.6`).
 2. When prompted, allow installation from **Unknown Sources** in your device security settings.
 3. Tap **Install** and launch FLUX. Future updates can be installed directly inside **Profile → Check for Updates**.
 
 ### 🐧 Linux
 - **AppImage**:
   ```bash
-  chmod +x Flux-1.0.22.AppImage
-  ./Flux-1.0.22.AppImage
+  chmod +x Flux-1.0.23.AppImage
+  ./Flux-1.0.23.AppImage
   ```
 - **Debian / Ubuntu**:
   ```bash
-  sudo dpkg -i flux_1.0.22_amd64.deb
+  sudo dpkg -i flux_1.0.23_amd64.deb
   ```
 
 ---
